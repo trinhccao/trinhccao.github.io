@@ -84,6 +84,20 @@
       "description": "Kỹ năng sống, đạo đức công dân, kinh tế và pháp luật cơ bản (THCS Lớp 6–9)",
       "colorHex": "#FFCA28",
       "iconKey": "book"
+    },
+    {
+      "id": "hoa_hoc",
+      "name": "Hoá học",
+      "description": "Hoá học",
+      "colorHex": "#FFCA28",
+      "iconKey": "book"
+    },
+    {
+      "id": "hsk1",
+      "name": "Hsk1",
+      "description": "Hsk1",
+      "colorHex": "#FFCA28",
+      "iconKey": "book"
     }
   ],
   "units": [
@@ -779,9 +793,73 @@
       "title": "Bài 1: Sống có lí tưởng, khoan dung và quyền tự do kinh doanh",
       "description": "Trách nhiệm công dân, nghĩa vụ nộp thuế và thích ứng biến đổi nghề nghiệp",
       "orderIndex": 1
+    },
+    {
+      "id": "hoa_hoc_9_1_u1",
+      "subjectId": "hoa_hoc",
+      "grade": "Lớp 9",
+      "semester": 1,
+      "title": "Bài 1: hoá học",
+      "description": "",
+      "orderIndex": 1
+    },
+    {
+      "id": "hsk1_tieng_trung_1_u1",
+      "subjectId": "hsk1",
+      "grade": "Tiếng Trung",
+      "semester": 1,
+      "title": "Bài 1: hsk bài 1",
+      "description": "",
+      "orderIndex": 1
     }
   ],
   "questions": [
+    {
+      "id": "hsk1_tieng_trung_1_001",
+      "unitId": "hsk1_tieng_trung_1_u1",
+      "subjectId": "hsk1",
+      "grade": "Tiếng Trung",
+      "semester": 1,
+      "difficulty": "EASY",
+      "questionType": "MULTIPLE_CHOICE",
+      "questionText": "Câu hỏi bài 1 hsk1",
+      "options": [
+        "Aaa",
+        "Bbbb",
+        "Cccc",
+        "Dddd"
+      ],
+      "correctIndex": 3,
+      "hint": "",
+      "explanation": "",
+      "englishWord": null,
+      "phonetic": null,
+      "exampleSentence": null,
+      "exampleTranslation": null
+    },
+    {
+      "id": "hoa_hoc_9_1_001",
+      "unitId": "hoa_hoc_9_1_u1",
+      "subjectId": "hoa_hoc",
+      "grade": "Lớp 9",
+      "semester": 1,
+      "difficulty": "EASY",
+      "questionType": "MULTIPLE_CHOICE",
+      "questionText": "Hoá học là gì",
+      "options": [
+        "Aaaa",
+        "Bbbb",
+        "Ccccc",
+        "Dddd"
+      ],
+      "correctIndex": 1,
+      "hint": "",
+      "explanation": "",
+      "englishWord": null,
+      "phonetic": null,
+      "exampleSentence": null,
+      "exampleTranslation": null
+    },
     {
       "id": "math_1_1_001",
       "unitId": "math_1_1_u1",
